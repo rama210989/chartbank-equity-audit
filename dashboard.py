@@ -162,12 +162,11 @@ elif page == "All Calls":
     })
 
     st.dataframe(
-        display_df.style.background_gradient(
-            subset=["Gain/Loss %"], cmap="RdYlGn", vmin=-100, vmax=200
-        ),
+        display_df,
         use_container_width=True,
         height=600
     )
+    
 
 # ── PAGE 3: FORGOTTEN CALLS ────────────────────────────────────────────────
 elif page == "Forgotten Calls":
